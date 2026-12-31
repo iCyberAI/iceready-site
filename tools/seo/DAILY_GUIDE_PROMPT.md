@@ -22,8 +22,9 @@ that no existing page in `/guides/` already covers. Then:
 
 Hard rules for ICE Ready copy:
 - NEVER say or imply ICE Ready encrypts documents. The device's OS does the
-  encryption. ICE Ready's protection is offline-only storage plus PIN lock,
-  triple-tap lock, and 30-second auto-lock.
+  encryption. ICE Ready's protection is offline-only storage plus
+  the phone's own passcode.
+- NEVER claim an in-app PIN, triple-tap lock, or auto-lock. The app has none.
 - NEVER say a phone copy replaces carrying originals. For noncitizens 18+,
   8 U.S.C. 1304(e) requires the original registration document.
 - No fabricated stats, quotes, or testimonials. One guide per day, quality over volume.
